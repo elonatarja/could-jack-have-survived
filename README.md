@@ -60,8 +60,24 @@ python -m pytest -q tests
 
 The portable notebook embeds the original CSV with a checksum and can be uploaded to Google Colab. No repository checkout is required for that downloaded notebook.
 
-## Team and sources
+## Project Structure
 
+The project is organized into several directories, each serving a specific purpose:
+
+- **`data/`** – Stores the datasets used for the Titanic passenger analysis.
+- **`docs/`** – Contains the project website and related documentation.
+- **`notebooks/`** – Includes Jupyter notebooks used for data exploration, analysis, and visualization.
+- **`poster/`** – Contains the visual poster presenting the project's findings.
+- **`src/`** – Holds the Python scripts used to build and generate the project deliverables.
+- **`tests/`** – Contains tests to verify the project's functionality.
+
+Additional files:
+
+- **`requirements.txt`** – Lists the Python dependencies required to run the project.
+- **`.gitignore`** – Specifies files and directories that Git should ignore.
+- **`README.md`** – Provides an overview of the project, its findings, resources, and instructions.
+
+## Team and sources
 **Group 1 : Elona Tarja ·  Kleant Laboti · Sarita Koci**
 
 [Assignment](https://evisp.github.io/ml-handbook/projects/one-page-finding/) · [Kaggle dataset](https://www.kaggle.com/competitions/titanic/data) · [Original screenplay](https://imsdb.com/scripts/Titanic.html) · [Artwork attribution](https://github.com/elonaelon000/could-jack-have-survived/blob/feature/titanic-interactive-exhibit/docs/assets/ATTRIBUTION.md)
